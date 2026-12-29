@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Sombrero Blanco</title>
+  <path d="M32 3 58 12V30C58 44 47 54 32 61 17 54 6 44 6 30V12Z" fill="#102a3f"/>
+  <path d="M21 27 24 16Q25 13 30 14L34 15Q39 13 40 17L43 27Z" fill="#fff"/>
+  <path d="M21 27Q32 32 43 27L44 30Q32 34 20 30Z" fill="#9dd7e8"/>
+  <ellipse cx="32" cy="33" rx="22" ry="6" fill="#fff"/>
+  <path d="M17 42Q32 48 47 42L42 48 32 55 22 48Z" fill="#fff"/>
+</svg>
